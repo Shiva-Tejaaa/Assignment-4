@@ -1,0 +1,56 @@
+1)A data type specifies the type of data a variable can holdand the operations that can be performed on it.
+Two categories of data types in Java:
+Primitive - byte, short, int, long, float, double, char, boolean.
+Non-Primitive - String, Arrays, Classes, Interfaces, Objects.
+
+2)Primitive data types:
+->Predefined by Java.
+->byte, short, int, long, float, double, char, boolean.
+->Stores actual value.
+->Have fixed default values.
+->Size depends on data type.
+Non-primitive data types:
+->Created by programmer or Java library.
+->String, Arrays, Classes, Objects, etc.
+->Stores address of object.
+->Default value is null.
+->Size depends on object structure.
+
+3)byte -> 8-bit, stores integers.
+ Example: byte b = 100;
+short -> 16-bit, stores integers.
+ Example: short s = 5000;
+int -> 32-bit, stores integers.
+ Example: int x = 100000;
+long -> 64-bit, stores big integers.
+ Example: long l = 10000000000L;
+float -> 32-bit, stores decimal values.
+ Example: float f = 3.14f;
+double -> 64-bit, stores decimal values.
+ Example: double d = 3.14159265359;
+char -> 16-bit, stores a single character.
+ Example: char c = 'A';
+boolean -> 1-bit, stores true or false.
+ Example: boolean flag = true;
+
+4)int:
+->Integer
+->4 bytes
+->-2b to +2b
+->int age=25;
+float:
+->Decimal
+->4 bytes
+->7 digit precision
+->float f=3.27f;
+double:
+->Decimal
+->8 bytes
+->16 digit precision
+->double d=3.27272727272727;
+
+5)
+int - 0
+double - 0.0
+boolean	- false
+String - null
